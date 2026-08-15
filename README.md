@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently studying **Cybersecurity**
 
-- 🌱 I’m currently learning **Python, Java**
+- 🌱 I’m currently learning **HTML, CSS, JAVASCRIPT**
 
 - 👯 I’m looking to a **job**
 
