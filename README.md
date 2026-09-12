@@ -1,23 +1,180 @@
-<h1 align="center">Hi 👋, I'm Nelson</h1>
-<h3 align="center">A passionate technology student  from Brazil</h3>
+# Hi, I'm Nelson Lisboa 👋
 
-- 🔭 I’m currently studying **Cybersecurity**
+Full Stack Developer focused on building secure, reliable and well-structured web applications.
 
-- 🌱 I’m currently learning **HTML, CSS, JAVASCRIPT**
+I have a background in **Systems Development** and **Information Security**, which allows me to approach software development with both engineering and security in mind.
 
-- 👯 I’m looking to a **job**
+My main stack includes **React, TypeScript, Node.js, Express, PostgreSQL and Prisma**, with a strong interest in Web Security, APIs and backend architecture.
 
-- 👨‍💻 All of my projects are available at [github.com/Nemhh25](github.com/Nemhh25)
+---
 
-- 📫 How to reach me **nelsondossantos739@gmail.com**
+## 🚀 Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/yoohspace" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="yoohspace" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nelsonlisboa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nelsonlisboa" height="30" width="40" /></a>
-<a href="https://instagram.com/yoohspace" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yoohspace" height="30" width="40" /></a>
-</p>
+### 🔐 Security Headers Scanner
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+A web security tool that analyzes HTTP security headers and assigns a security grade from **A to F**.
 
+The backend was designed with SSRF protection in mind, including:
+
+- DNS and IP validation
+- Blocking of private and internal network ranges
+- Manual redirect handling
+- Request timeouts
+- Rate limiting by IP
+- HTTP security header analysis
+
+**Tech:** React · TypeScript · Node.js · Express
+
+[Live Demo](https://header-scanner-three.vercel.app/) · [Repository](https://github.com/Nemhh25/header-scanner)
+
+---
+
+### ✅ Full Stack Task Manager
+
+A full-stack task management application with authentication and per-user resource authorization.
+
+Key features:
+
+- REST API
+- CRUD operations
+- JWT authentication using httpOnly cookies
+- Password hashing with bcrypt
+- Resource ownership authorization
+- PostgreSQL database
+- Prisma ORM
+- Restricted CORS configuration
+- Centralized error handling
+
+**Tech:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma
+
+[Live Demo](https://task-manager-nelson-2862.vercel.app/)
+
+---
+
+### 📊 GitHub Analytics Dashboard
+
+A responsive dashboard that consumes the GitHub REST API and allows users to analyze repositories and GitHub profiles.
+
+The project focuses on:
+
+- API data fetching
+- Type-safe API models
+- Filtering and sorting
+- Data aggregation
+- Responsive interfaces
+- Reusable React components
+
+**Tech:** React · TypeScript · GitHub REST API
+
+[Live Demo](https://github-dashboard-wine.vercel.app/) · [Repository](https://github.com/Nemhh25/github-dashboard)
+
+---
+
+### 🎈 POP Balloon
+
+A complete clicker/idle game developed with Godot and GDScript.
+
+The project includes:
+
+- Progressive balloon system
+- Upgrade system
+- Automatic DPS equipment
+- Critical hits
+- Combo mechanics
+- Boss encounters
+- Endless Mode
+- Save system
+- Game statistics
+- Settings
+- Gameplay balancing
+- Release builds
+
+This project allowed me to work beyond Web Development and explore game architecture, state management, progression systems and product iteration.
+
+**Tech:** Godot · GDScript
+
+[Repository](https://github.com/Nemhh25/POP-Balloon) [Buy Game](https://nemhh25.itch.io/pop-balloon)
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React
+- React Router
+- Vite
+
+### Backend
+
+- Node.js
+- Express
+- REST APIs
+- Authentication & Authorization
+- JWT
+- bcrypt
+
+### Database
+
+- PostgreSQL
+- Prisma ORM
+- Relational Data Modeling
+- Migrations
+- CRUD
+
+### Web Security
+
+- SSRF Mitigation
+- IDOR Prevention
+- CORS
+- Rate Limiting
+- HTTP Security Headers
+- httpOnly Cookies
+- Authentication & Authorization
+
+### Tools & Other Technologies
+
+- Git
+- GitHub
+- ESLint
+- Linux
+- Python
+- Java
+- PHP
+- TCP/IP
+- Networking
+
+---
+
+## 🎓 Education
+
+**Information Security**  
+FATEC Antônio Russo — São Caetano do Sul
+
+**Systems Development**  
+ETEC Lauro Gomes — São Bernardo do Campo
+
+**Systems Analysis and Development**  
+Estácio - Diadema
+
+---
+
+## 🌎 Languages
+
+- Portuguese — Native
+- English — Advanced
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/nelsonlisboa/
+- GitHub: https://github.com/Nemhh25
+
+---
+
+> I enjoy building software that goes beyond simply working — with attention to architecture, security, maintainability and user experience.
