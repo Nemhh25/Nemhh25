@@ -6,6 +6,10 @@ I have a background in **Systems Development** and **Information Security**, whi
 
 My main stack includes **React, TypeScript, Node.js, Express, PostgreSQL and Prisma**, with a strong interest in Web Security, APIs and backend architecture.
 
+## 🌐 Portfolio
+
+Explore my bilingual portfolio: **[nelson-lisboa-portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/)**
+
 ---
 
 ## 🚀 Featured Projects
