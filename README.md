@@ -1,184 +1,30 @@
 # Hi, I'm Nelson Lisboa 👋
 
-Full Stack Developer focused on building secure, reliable and well-structured web applications.
+Full Stack Developer with a background in **Systems Development** and **Information Security**. I build web applications that are secure, reliable and well structured, with a special interest in APIs, backend architecture and web security.
 
-I have a background in **Systems Development** and **Information Security**, which allows me to approach software development with both engineering and security in mind.
+🌐 [Portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/nelsonlisboa/)
 
-My main stack includes **React, TypeScript, Node.js, Express, PostgreSQL and Prisma**, with a strong interest in Web Security, APIs and backend architecture.
+## Featured projects
 
-## 🌐 Portfolio
+| Project | What it is | Tech | Links |
+| --- | --- | --- | --- |
+| 🔐 **Security Headers Scanner** | Grades a site's HTTP security headers from A to F, with an SSRF-hardened backend | React · TypeScript · Node.js · Express | [Demo](https://header-scanner-three.vercel.app/) · [Code](https://github.com/Nemhh25/header-scanner) |
+| ✅ **Task Manager** | Full-stack task app with JWT auth in httpOnly cookies and per-user authorization | React · TypeScript · Express · PostgreSQL · Prisma | [Demo](https://task-manager-nelson-2862.vercel.app/) |
+| 📊 **GitHub Analytics Dashboard** | Analyzes GitHub profiles and repositories through the GitHub REST API | React · TypeScript | [Demo](https://github-dashboard-wine.vercel.app/) · [Code](https://github.com/Nemhh25/github-dashboard) |
+| 🎈 **POP Balloon** | Complete clicker/idle game with upgrades, bosses, endless mode and saves | Godot · GDScript | [itch.io](https://nemhh25.itch.io/pop-balloon) · [Code](https://github.com/Nemhh25/POP-Balloon) |
 
-Explore my portfolio: **[nelson-lisboa-portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/)**
+## Stack
 
----
+- **Frontend:** TypeScript, React, React Router, Vite, HTML, CSS
+- **Backend:** Node.js, Express, REST APIs, JWT, bcrypt
+- **Database:** PostgreSQL, Prisma
+- **Security:** SSRF mitigation, IDOR prevention, CORS, rate limiting, security headers
+- **Also:** Git, Linux, Python, Java, PHP, Godot
 
-## 🚀 Featured Projects
+## Education
 
-### 🔐 Security Headers Scanner
+- Information Security, FATEC Antônio Russo
+- Systems Development, ETEC Lauro Gomes
+- Systems Analysis and Development, Estácio
 
-A web security tool that analyzes HTTP security headers and assigns a security grade from **A to F**.
-
-The backend was designed with SSRF protection in mind, including:
-
-- DNS and IP validation
-- Blocking of private and internal network ranges
-- Manual redirect handling
-- Request timeouts
-- Rate limiting by IP
-- HTTP security header analysis
-
-**Tech:** React · TypeScript · Node.js · Express
-
-[Live Demo](https://header-scanner-three.vercel.app/) · [Repository](https://github.com/Nemhh25/header-scanner)
-
----
-
-### ✅ Full Stack Task Manager
-
-A full-stack task management application with authentication and per-user resource authorization.
-
-Key features:
-
-- REST API
-- CRUD operations
-- JWT authentication using httpOnly cookies
-- Password hashing with bcrypt
-- Resource ownership authorization
-- PostgreSQL database
-- Prisma ORM
-- Restricted CORS configuration
-- Centralized error handling
-
-**Tech:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma
-
-[Live Demo](https://task-manager-nelson-2862.vercel.app/)
-
----
-
-### 📊 GitHub Analytics Dashboard
-
-A responsive dashboard that consumes the GitHub REST API and allows users to analyze repositories and GitHub profiles.
-
-The project focuses on:
-
-- API data fetching
-- Type-safe API models
-- Filtering and sorting
-- Data aggregation
-- Responsive interfaces
-- Reusable React components
-
-**Tech:** React · TypeScript · GitHub REST API
-
-[Live Demo](https://github-dashboard-wine.vercel.app/) · [Repository](https://github.com/Nemhh25/github-dashboard)
-
----
-
-### 🎈 POP Balloon
-
-A complete clicker/idle game developed with Godot and GDScript.
-
-The project includes:
-
-- Progressive balloon system
-- Upgrade system
-- Automatic DPS equipment
-- Critical hits
-- Combo mechanics
-- Boss encounters
-- Endless Mode
-- Save system
-- Game statistics
-- Settings
-- Gameplay balancing
-- Release builds
-
-This project allowed me to work beyond Web Development and explore game architecture, state management, progression systems and product iteration.
-
-**Tech:** Godot · GDScript
-
-[Repository](https://github.com/Nemhh25/POP-Balloon) [Buy Game](https://nemhh25.itch.io/pop-balloon)
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- TypeScript
-- React
-- React Router
-- Vite
-
-### Backend
-
-- Node.js
-- Express
-- REST APIs
-- Authentication & Authorization
-- JWT
-- bcrypt
-
-### Database
-
-- PostgreSQL
-- Prisma ORM
-- Relational Data Modeling
-- Migrations
-- CRUD
-
-### Web Security
-
-- SSRF Mitigation
-- IDOR Prevention
-- CORS
-- Rate Limiting
-- HTTP Security Headers
-- httpOnly Cookies
-- Authentication & Authorization
-
-### Tools & Other Technologies
-
-- Git
-- GitHub
-- ESLint
-- Linux
-- Python
-- Java
-- PHP
-- TCP/IP
-- Networking
-
----
-
-## 🎓 Education
-
-**Information Security**  
-FATEC Antônio Russo — São Caetano do Sul
-
-**Systems Development**  
-ETEC Lauro Gomes — São Bernardo do Campo
-
-**Systems Analysis and Development**  
-Estácio - Diadema
-
----
-
-## 🌎 Languages
-
-- Portuguese — Native
-- English — Advanced
-
----
-
-## 📫 Contact
-
-- LinkedIn: https://www.linkedin.com/in/nelsonlisboa/
-- GitHub: https://github.com/Nemhh25
-
----
-
-> I enjoy building software that goes beyond simply working — with attention to architecture, security, maintainability and user experience.
+Portuguese (native) · English (advanced)
