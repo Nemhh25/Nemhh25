@@ -1,6 +1,6 @@
 # Hi, I'm Nelson Lisboa 👋
 
-Full Stack Developer with a background in **Systems Development** and **Information Security**. I build web applications that are secure, reliable and well structured, with a special interest in APIs, backend architecture and web security.
+Full Stack Developer with a background in **Systems Development** and **Information Security**.
 
 🌐 [Portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/nelsonlisboa/)
 
