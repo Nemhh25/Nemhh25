@@ -8,7 +8,7 @@ My main stack includes **React, TypeScript, Node.js, Express, PostgreSQL and Pri
 
 ## 🌐 Portfolio
 
-Explore my bilingual portfolio: **[nelson-lisboa-portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/)**
+Explore my portfolio: **[nelson-lisboa-portfolio](https://nemhh25.github.io/nelson-lisboa-portfolio/)**
 
 ---
 
